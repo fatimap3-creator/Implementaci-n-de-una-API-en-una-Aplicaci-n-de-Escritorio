@@ -1,0 +1,14 @@
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\bin\Debug\AppRecetasAPI.exe.config
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\bin\Debug\AppRecetasAPI.exe
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\bin\Debug\AppRecetasAPI.pdb
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.csproj.AssemblyReference.cache
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.Form1.resources
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.Properties.Resources.resources
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.csproj.GenerateResource.cache
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.csproj.CoreCompileInputs.cache
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecet.645931BC.Up2Date
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.exe
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.pdb
+C:\Users\Fatima\source\repos\AppRecetasAPI\AppRecetasAPI\obj\Debug\AppRecetasAPI.exe.config
